@@ -1,4 +1,4 @@
-### Main screen (packs)
+Main screen (packs)
 https://live.medito.app/api/pages/packs
 - data->content->title:String Page title (not used yet)
 - data->content->items[]->
@@ -16,7 +16,7 @@ https://live.medito.app/api/pages/packs
           color_primary: String - tile main colour (bg) #AARRGGBB (if "", use #FFFFFFFF (white))
           color_secondary: String - tile second colour (font) #AARRGGBB (if "", use #00000000 (black))
 -------------------------------
-### Folder Screen
+Folder Screen
 https://live.medito.app/api/{link from above, which should include "/pages/"}
 - data->content->title:String - Folder title (text on App Bar)
 - data->content->subtitle:String - Folder subtitle (not used yet)
@@ -33,7 +33,7 @@ https://live.medito.app/api/{link from above, which should include "/pages/"}
       item_cover[]: Array, only 1 item (if empty, hide image view in UI)
           -> url: String - url for pack image
 -------------------------------
-### Session Options Screen
+Session Options Screen
 https://live.medito.app/api/{link from above, which should include "/pages/"}
 - data->content->
     title:String - Session title (text on App Bar)
@@ -49,17 +49,17 @@ https://live.medito.app/api/{link from above, which should include "/pages/"}
         -> url: String  - url of audio mp3
     background_sound: Boolean - If true, call endpoint to get bg music. If false, hide bg music row
 -------------------------------
-### Background sounds:
+Background sounds:
 https://live.medito.app/api/pages/backgroundsounds/files
 - data[] (array for each sound)
   content->title: Name of the background sound
   url: url of audio file
 -------------------------------
-### Text Screen:
+Text Screen:
 https://live.medito.app/api/{link from above, which should include "/pages/"}}
 - data->content->
     title: String - Article title (text on App Bar)
     body: String - Markdown article text body (Not ready yet)
 -------------------------------
-### Daily Meditation:
+Daily Meditation:
 (exactly the same as a normal session)
