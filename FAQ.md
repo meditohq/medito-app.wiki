@@ -5,6 +5,14 @@
 * Tell all your friends and family about us
 * Talk about us and follow us on social media. [Twitter](https://twitter.com/meditohq), [Facebook](https://www.facebook.com/MeditoHQ/), [Instagram](https://www.instagram.com/meditohq).
 
+# Will you add a pack of meditations for XYZ?
+
+You can suggest meditations on the [discussions](https://github.com/meditohq/medito-app/discussions) page. We try our best to add as many packs as we can, but since we are a small team of volunteers, it takes a considerable amount of time and effort to plan, write, proofread record, edit and upload sessions. You can support us [here](https://meditofoundation.org/donate/). We try to keep our content as secular as possible to attract the widest audience possible.
+
+# Why isn't Medito available in my language?
+
+We would love Medito to be available in all languages but translating takes a long time and and a lot of effort or a lot of money. We have some volunteers helping to translate but since they are freely giving their time we cannot give an estimate on when these languages will be available. If you want to help, contact us! 
+
 # I had to reset my phone and lost my progress, how do I get it back?
 
 The good news is that if you've been meditating regularly, you cannot lose your progress! The skills that you've developed will stay with you forever. 😉
@@ -46,6 +54,10 @@ You can control the background audio volume with the volume icon on the top righ
 
 ![player screen](https://i.imgur.com/8kYmQjB.png)
 
-# Will you add a pack of meditations for XYZ?
+# Why can't I see my offline sessions?
 
-You can suggest meditations on the [discussions](https://github.com/meditohq/medito-app/discussions) page. We try our best to add as many packs as we can, but since we are a small team of volunteers, it takes a considerable amount of time and effort to plan, write, proofread record, edit and upload sessions. You can support us [here](https://meditofoundation.org/donate/).
+There is an open [issue](https://github.com/meditohq/medito-app/issues/43) for this which will be fix in an upcoming release. It is a bug that only seems to affect some models of Android phones.
+
+# Will there be more (female?) voice options?
+
+In the future, yes! Since all our narrators are giving their time for free, we cannot give any time estimates.
