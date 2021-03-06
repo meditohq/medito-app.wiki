@@ -35,6 +35,6 @@ Here are a few tips to get your stats back:
 
 # The background audio is too loud!
 
-You can control the background audio volume with the volume icon on the top right of the audio player. The default audio is too loud and [will be fixed](https://github.com/meditohq/medito-app/issues/5#issuecomment-790056909) in an upcoming version
+You can control the background audio volume with the volume icon on the top right of the audio player. The default audio is too loud and [will be fixed](https://github.com/meditohq/medito-app/issues/5#issue-820175287) in an upcoming version
 
 ![player screen](https://i.imgur.com/8kYmQjB.png)
