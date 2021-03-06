@@ -20,7 +20,7 @@ Here are a few tips to get your stats back:
 
  ![updated streak](https://i.imgur.com/FLsve5Q.png)
 
-# To mark sessions as listened-to
+###  To mark sessions as listened-to
 1. Go to a session that you previously listened to
 
  ![session](https://i.imgur.com/JmUyAEM.png)
