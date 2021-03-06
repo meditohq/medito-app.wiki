@@ -11,18 +11,18 @@ Here are a few tips to get your stats back:
 ![pencil](https://imgur.com/z44G6Ym)
 
 3. Type in your streak and press save
-![edit popup](https://imgur.com/hp7nhp4)
+![edit popup](https://imgur.com/hp7nhp4.png)
 
 4. Your streak will be updated 
-![updated streak](https://imgur.com/P3n2IK0)
+![updated streak](https://imgur.com/P3n2IK0.png)
 
 # To mark sessions as listened-to
 1. Go to a session that you previously listened to
-![session](https://imgur.com/rJPG1am)
+![session](https://imgur.com/rJPG1am.png)
 
 2. Long-press on it and press the check mark in the corner
-![long press](https://imgur.com/dmdRrk9)
+![long press](https://imgur.com/dmdRrk9.png)
 
 3. The session is now marked as listened-to
-![checked](https://imgur.com/76durMh)
+![checked](https://imgur.com/76durMh.png)
 
