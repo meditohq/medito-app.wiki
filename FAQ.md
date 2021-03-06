@@ -1,3 +1,10 @@
+# How can I support you?
+
+* Donate to the project [here](https://meditofoundation.org/donate/) or on [PayPal](paypal.me/meditofoundation).
+* Leave us a glowing 5-star review on the [Play Store](https://play.google.com/store/apps/details?id=meditofoundation.medito&hl=en_US&gl=US) or [App Store](https://apps.apple.com/us/app/medito/id1500780518)
+* Tell all your friends and family about us
+* Talk about us and follow us on social media. [Twitter](https://twitter.com/meditohq), [Facebook](https://www.facebook.com/MeditoHQ/), [Instagram](https://www.instagram.com/meditohq).
+
 # I had to reset my phone and lost my progress, how do I get it back?
 
 The good news is that if you've been meditating regularly, you cannot lose your progress! The skills that you've developed will stay with you forever. 😉
@@ -38,3 +45,7 @@ Here are a few tips to get your stats back:
 You can control the background audio volume with the volume icon on the top right of the audio player. The default volume is too loud and [will be fixed](https://github.com/meditohq/medito-app/issues/5#issue-820175287) in an upcoming version
 
 ![player screen](https://i.imgur.com/8kYmQjB.png)
+
+# Will you add a pack of meditations for XYZ?
+
+You can suggest meditations on the [discussions](https://github.com/meditohq/medito-app/discussions) page. We try our best to add as many packs as we can, but since we are a small team of volunteers, it takes a considerable amount of time and effort to plan, write, proofread record, edit and upload sessions. You can support us [here](https://meditofoundation.org/donate/).
