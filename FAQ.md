@@ -5,23 +5,24 @@ The good news is that if you've been meditating regularly, you cannot lose your 
 Here are a few tips to get your stats back:
 
 1. Go to the stats screen on the home page:
-![](https://imgur.com/yFsfwLY)
+![stats](https://imgur.com/yFsfwLY)
 
 2. Click on the pencil icon next to the stat you want to change
-![](https://imgur.com/z44G6Ym)
+![pencil](https://imgur.com/z44G6Ym)
 
 3. Type in your streak and press save
-![](https://imgur.com/hp7nhp4)
+![edit popup](https://imgur.com/hp7nhp4)
 
 4. Your streak will be updated 
-![](https://imgur.com/P3n2IK0)
+![updated streak](https://imgur.com/P3n2IK0)
 
-5. Go to a session that you previously listened to
-![](https://imgur.com/rJPG1am)
+# To mark sessions as listened-to
+1. Go to a session that you previously listened to
+![session](https://imgur.com/rJPG1am)
 
-6. Long-press on it and press the check mark in the corner
-![](https://imgur.com/dmdRrk9)
+2. Long-press on it and press the check mark in the corner
+![long press](https://imgur.com/dmdRrk9)
 
-7. The session is now marked as listened-to
-![](https://imgur.com/76durMh)
+3. The session is now marked as listened-to
+![checked](https://imgur.com/76durMh)
 
