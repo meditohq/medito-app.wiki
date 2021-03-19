@@ -1,5 +1,3 @@
-# Session
-
 Get the details and files of a session.
 
 ## Endpoint
