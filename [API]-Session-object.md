@@ -72,7 +72,7 @@ DBD
 **`subtitle`** *string*
 
 The session’s subtitle, meant to be displayable to users. It is displayed whenever it is shown in a folder. 
-Can be `null` or`empty`
+Can be `null` or `empty`
 
 ---
 
