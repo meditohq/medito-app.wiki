@@ -93,7 +93,7 @@ Returns `false` or `null` if not.
 
 The session’s cover image.
 
-Returns the id of the PNG or SVG image. To retrieve the image you can format the URL this way:
+Returns the id of the PNG or SVG image. To retrieve the image:
 
 GET `/assets/cover:id`
 
