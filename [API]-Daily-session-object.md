@@ -111,7 +111,7 @@ Always starts with `#`. Used as a secondary color on the session's settings and 
 
 **`author.html`** *associative array*
 
-A key-value pair that you use on the session' settings and player screen. It always contains HTML tags.
+A key-value pair that you use on the session' settings and player screen. It contains HTML tags.
 Can be `null` or `empty`
 
 ---
