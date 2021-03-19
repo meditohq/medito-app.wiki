@@ -89,7 +89,7 @@ Returns `false` or `null` if not.
 
 **`cover`** *string*
 
-Returns the id of the cover image. The cover image can be .PNG or .SVG. 
+Returns the cover image id. The cover image can be .PNG or .SVG. 
 
 The URL for the image is:
  
