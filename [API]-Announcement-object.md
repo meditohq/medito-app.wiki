@@ -65,9 +65,9 @@ Type *url* opens a webview.
 
 Content path.
 
-For type *folder*, *session*, *daily*, *article* returns an ID.
+For type *folder*, *session*, *daily*, *article* it returns an ID.
 
-For type *url* it retuns a web URL.
+For type *url* it returns a web URL.
 
 ---
 
