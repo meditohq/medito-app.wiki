@@ -90,6 +90,8 @@ DOMAIN/assets/cover id
 
 A list of items present in the folder, meant to be displayable to the user on the folder's screen.
 
+Child attributes:
+
 - `items.item.id` *number*
 
     The item ID
