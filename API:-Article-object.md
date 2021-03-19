@@ -2,11 +2,11 @@
 
 Get the details of an article.
 
-### Endpoint
+## Endpoint
 
 **GET**  `/items/articles/:id`
 
-### The article object
+## The article object
 
 For article with **`id`** is `1`.
 
@@ -21,23 +21,26 @@ For article with **`id`** is `1`.
 }
 ```
 
-### Attributes
+## Attributes
 
 **`id`** *number*
 
 Unique identifier for the object.
 
+---
 
 **`title`** *string*
 
 The article’s title, meant to be displayable to the user. It is displayed when reading the article or whenever it is shown in a folder.
 
+---
 
 **`subtitle`** *string*
 
 The session’s subtitle, meant to be displayable to users. It is displayed whenever it is shown in a folder. 
 Can be `null` or `empty`
 
+---
 
 **`html`** *string*
 
