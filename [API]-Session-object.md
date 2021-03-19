@@ -31,13 +31,15 @@ Session with **`id`** is `47`.
       {
         "file": {
           "id": "6dc8dd3b-d81f-4b73-a7b7-c4fbc9b73e92",
-          "voice": "Steven"
+          "voice": "Giovanni",
+          "length": "00:15:02"
         }
       },
       {
         "file": {
           "id": "0d169852-9636-4736-b7e3-015b60c7f638",
-          "voice": "Will"
+          "voice": "Giovanni",
+          "length": "00:33:27"
         }
       }
     ]
@@ -115,3 +117,17 @@ Can be `null` or `empty`
 **`audio`** *array containing objects*
 
 A list of audio files for this session, meant to be displayable to the user on the session's settings screen.
+
+Child attributes:
+
+- `audio.file.id` *number*
+
+    The file ID
+
+- `audio.file.voice` *string*
+
+    The name of the voice artist.
+
+- `audio.file.length` *string*
+
+    The length of the file. Always in the HH:MM:SS format
