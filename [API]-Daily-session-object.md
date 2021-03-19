@@ -1,6 +1,6 @@
 Get the details and files of a daily meditation session.
 
-This is exactly the same as the [Session object](https://github.com/meditohq/medito-app/wiki/%5BAPI%5D-Session-object).
+This is exactly the same structure as the [Session object](https://github.com/meditohq/medito-app/wiki/%5BAPI%5D-Session-object).
 
 ## Endpoint
 
