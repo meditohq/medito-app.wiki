@@ -31,13 +31,15 @@ Daily with **`id`** is `2`.
       {
         "file": {
           "id": "22615404-a2af-4aa3-91b6-4b81e6285098",
-          "voice": "Will"
+          "voice": "Will",
+          "length": "00:05:02"
         }
       },
       {
         "file": {
           "id": "200f96b1-4d59-4383-a205-b6a98c77ed01",
-          "voice": "Will"
+          "voice": "Will",
+          "length": "01:08:45"
         }
       }
     ]
@@ -115,3 +117,15 @@ Can be `null` or `empty`
 **`audio`** *array containing objects*
 
 A list of audio files for this session, meant to be displayable to the user on the session's settings screen.
+
+- `audio.file.id` *number*
+
+    The file ID
+
+- `audio.file.voice` *string*
+
+    The name of the voice artist.
+
+- `audio.file.length` *string*
+
+    The length of the file. Always in the HH:MM:SS format
