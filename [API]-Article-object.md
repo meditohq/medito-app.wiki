@@ -1,5 +1,3 @@
-# Article
-
 Get the details of an article.
 
 ## Endpoint
