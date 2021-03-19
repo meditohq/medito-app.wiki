@@ -4,6 +4,10 @@ Get the details of an article.
 
 **GET**  `/items/articles/:id`
 
+## **Parameters**
+
+N/A
+
 ## The article object
 
 For article with **`id`** is `1`.
