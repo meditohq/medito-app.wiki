@@ -10,8 +10,6 @@ N/A
 
 ## The announcement object
 
-Folder with **`id`** is `22`.
-
 ```json
 {
   "data": {
