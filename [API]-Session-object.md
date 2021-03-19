@@ -1,6 +1,6 @@
 Get the details and files of a session.
 
-ℹ The [Daily Session object](https://github.com/meditohq/medito-app/wiki/%5BAPI%5D-Daily-session-object) has the same structure.
+ⓘ The [Daily Session object](https://github.com/meditohq/medito-app/wiki/%5BAPI%5D-Daily-session-object) has the same structure.
 
 ## Endpoint
 
