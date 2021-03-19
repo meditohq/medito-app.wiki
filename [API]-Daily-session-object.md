@@ -118,6 +118,8 @@ Can be `null` or `empty`
 
 A list of audio files for this session, meant to be displayable to the user on the session's settings screen.
 
+Child attributes:
+
 - `audio.file.id` *number*
 
     The file ID
