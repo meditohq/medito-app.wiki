@@ -31,19 +31,19 @@ N/A
 
 Returns the icon id (TBA). 
 
-Can be `null` or`empty`. In this case, the announcement should display accordingly.
+Can be `null` or `empty`. In this case, the announcement should display accordingly.
 
 ---
 
 **`color_primary`** *string*
 
-Always starts with `#`. Used as a icon and button background color.
+Always starts with `#`. Used for the icon and button background color.
 
 ---
 
 **`body`** *string*
 
-The announcement's body. It contains HTML.
+The announcement's body. Contains HTML.
 
 ---
 
