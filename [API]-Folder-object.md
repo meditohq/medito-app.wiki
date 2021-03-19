@@ -98,7 +98,7 @@ Child attributes:
 
 - `items.item.type` *string*
 
-    The item type. Can be a *folder*, *session*, *daily*, *article*.
+    The item type. Can be *folder*, *session*, *daily*, *article*.
 
 - `items.item.title` *string*
 
