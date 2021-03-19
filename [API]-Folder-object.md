@@ -80,11 +80,11 @@ Can be `null` or`empty`
 
 **`cover`** *string*
 
-The folder’s cover image. 
+Returns the cover image id. The cover image can be .PNG or .SVG. 
 
-Returns the id of the PNG or SVG image. To retrieve the image:
-
-GET `/assets/cover:id`
+The URL for the image is:
+ 
+`/assets/{{cover}}`
 
 ---
 
