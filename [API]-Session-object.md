@@ -10,7 +10,7 @@ Get the details and files of a session.
 
 ## The session object
 
-Session with **`id`** is `11`.
+Session with **`id`** is `47`.
 
 ```json
 {
