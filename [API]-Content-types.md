@@ -1,4 +1,6 @@
-The folder, packs and announcement objects relate to other objects. 
+(this needs to be re-written)
+
+he folder, packs and announcement objects relate to other objects. 
 
 In the response, you get all the information you need to reach the related objects.
 
