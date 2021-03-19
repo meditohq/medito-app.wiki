@@ -80,6 +80,8 @@ Can be `null` or`empty`
 
 **`cover`** *string*
 
+The folder’s cover image. 
+
 Returns the id of the PNG or SVG image. To retrieve the image you can format the URL this way:
 
 DOMAIN/assets/cover id
