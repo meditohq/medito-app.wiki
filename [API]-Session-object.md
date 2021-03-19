@@ -15,33 +15,24 @@ Session with **`id`** is `11`.
 ```json
 {
   "data": {
-    "id": 11,
-    "title": "Science of meditation",
-    "alternative_title": null,
-    "subtitle": "5 - 10 min",
-    "description": "In this session, we'll [consider](test) the science behind meditation. Meditation has been shown to increase brain matter in the hippocampus, improve memory, increase density in the pre-frontal cortex, improve problem solving and regulation of emotions, and shrink the amygdala, reducing anxiety and stress.",
-    "background_sound": true,
-    "cover": "623f9231-5043-4bde-8bf8-660bdcfcf273",
-    "color_primary": "#C2FFEC",
+    "id": 47,
+    "title": "Mantra meditation for sleep",
+    "alternative_title": "Giovanni - Mantra meditation for sleep",
+    "description": "Calm down your mind and refine your awareness by replacing your many thoughts with a single mantra. This is a great way to prepare the mind for sleep. The mantra is practiced in four stages: out loud, whispering, thinking, and pure listening.",
+    "background_sound": false,
+    "cover": "e1f21907-8e97-4b7b-acc1-826e38e11192",
+    "color_primary": "#EBE7E4",
     "color_secondary": "#000000",
     "author": {
-      "html": "By <a href=\\"<https://www.uclahealth.org/marc/mindful-meditations\\">UCLA</a>">
+      "name": "Giovanni Dienstmann",
+      "html": "By <a href=\"https://liveanddare.com/\">Giovanni Dienstmann</a>"
     },
     "audio": [
       {
         "file": {
-          "id": "1e78e040-4ffb-4d42-a32c-97060126defb",
-          "voice": "Will",
-          "length": "00:05:02"
+          "id": "da3562eb-e83b-4589-bfb3-619349b18885",
+          "voice": "Giovanni"
         }
-      },
-      {
-        "file": {
-          "id": "328a76d8-81e5-4dc3-9d7e-04e1d826492a",
-          "voice": "Will",
-          "length": "00:10:03"
-        }
-      }
       }
     ]
   }
