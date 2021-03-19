@@ -46,4 +46,4 @@ Can be `null` or `empty`
 
 **`html`** *string*
 
-The article's body, meant to be displayable to the user. It contains any sort of HTML tags.
+The article's body, meant to be displayable to the user. It contains HTML tags.
