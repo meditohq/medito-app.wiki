@@ -17,7 +17,7 @@ For article with **`id`** is `1`.
   "data": {
     "id": 1,
     "title": "Updates",
-		"subtitle": "Read about our latest news",
+    "subtitle": "Read about our latest news",
     "html": "<p>We have updated the app! <b>We hope you like it</b></p>"
   }
 }
