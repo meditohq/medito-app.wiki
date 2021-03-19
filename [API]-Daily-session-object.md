@@ -89,11 +89,11 @@ Returns `false` or `null` if not.
 
 **`cover`** *string*
 
-The session’s cover image.
+Returns the id of the cover image. The cover image can be .PNG or .SVG. 
 
-Returns the id of the PNG or SVG image. To retrieve the image:
-
-GET `/assets/cover:id`
+The URL for the image is:
+ 
+`/assets/{{cover}}`
 
 ---
 
@@ -125,6 +125,10 @@ Child attributes:
 - `audio.file.id` *number*
 
     The file ID
+
+    The URL for the file is:
+
+    /assets/{{audio.file.id}}
 
 - `audio.file.voice` *string*
 
