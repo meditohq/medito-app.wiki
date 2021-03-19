@@ -18,6 +18,7 @@ Session with **`id`** is `47`.
     "id": 47,
     "title": "Mantra meditation for sleep",
     "alternative_title": "Giovanni - Mantra meditation for sleep",
+    "subtitle": "10 - 15 min",
     "description": "Calm down your mind and refine your awareness by replacing your many thoughts with a single mantra. This is a great way to prepare the mind for sleep. The mantra is practiced in four stages: out loud, whispering, thinking, and pure listening.",
     "background_sound": false,
     "cover": "e1f21907-8e97-4b7b-acc1-826e38e11192",
