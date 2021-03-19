@@ -24,7 +24,6 @@ Session with **`id`** is `11`.
     "color_primary": "#EBE7E4",
     "color_secondary": "#000000",
     "author": {
-      "name": "Giovanni Dienstmann",
       "html": "By <a href=\"https://liveanddare.com/\">Giovanni Dienstmann</a>"
     },
     "audio": [
