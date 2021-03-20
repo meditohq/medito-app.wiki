@@ -2,7 +2,7 @@ Get the details and items of a folder.
 
 ## Endpoint
 
-**GET**  `/items/folders/:id`
+**GET**  `/items/folders/{{id}}`
 
 ## **Parameters**
 
