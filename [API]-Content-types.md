@@ -8,12 +8,12 @@ Below we list all the different types and their related calls.
 
 
 
-| Type          | Call                     |
-| ------------- |:------------------------:|
-| folder        | /items/folders/:id       |
-| session       | /items/sessions/:id      |
-| daily         | /items/dailies/:id       |
-| article       | /items/articles/:id      |
+| Type          | Call                        |
+| ------------- |:---------------------------:|
+| folder        | /items/folders/{{id}}       |
+| session       | /items/sessions/{{id}}      |
+| daily         | /items/dailies/{{id}}       |
+| article       | /items/articles/{{id}}      |
 
 
 
@@ -25,7 +25,7 @@ Below we list all the different types and their related calls.
 
 (or `"button_type": "folder"` for the announcement)
 
-**GET**  `/items/folders/:id`
+**GET**  `/items/folders/{{id}}`
 
 ### Example
 
@@ -49,7 +49,7 @@ To reach the folder:
 
 (or `"button_type": "session"` for the announcement)
 
-**GET**  `/items/sessions/:id`
+**GET**  `/items/sessions/{{id}}`
 
 ### Example
 
@@ -73,7 +73,7 @@ To reach the session:
 
 (or `"button_type": "daily"` for the announcement)
 
-**GET**  `/items/dailies/:id`
+**GET**  `/items/dailies/{{id}}`
 
 ### Example
 
@@ -97,7 +97,7 @@ To reach the session:
 
 (or `"button_type": "article"` for the announcement)
 
-**GET**  `/items/articles/:id`
+**GET**  `/items/articles/{{id}}`
 
 ### Example
 
