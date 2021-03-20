@@ -84,7 +84,7 @@ Returns the cover image id. The cover image can be .PNG or .SVG.
 
 The URL for the image is:
  
-`/assets/{{cover}}`
+`/assets/{{cover}}?download`
 
 ---
 
