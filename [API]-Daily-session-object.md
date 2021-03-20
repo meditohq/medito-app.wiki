@@ -4,7 +4,7 @@ Get the details and files of a daily meditation session.
 
 ## Endpoint
 
-**GET**  `/items/dailies/:id`
+**GET**  `/items/dailies/{{id}}`
 
 ## **Parameters**
 
