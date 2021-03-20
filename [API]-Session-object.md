@@ -4,7 +4,7 @@ Get the details and files of a session.
 
 ## Endpoint
 
-**GET**  `/items/sessions/:id`
+**GET**  `/items/sessions/{{id}}`
 
 ## **Parameters**
 
