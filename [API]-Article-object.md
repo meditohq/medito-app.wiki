@@ -2,7 +2,7 @@ Get the details of an article.
 
 ## Endpoint
 
-**GET**  `/items/articles/:id`
+**GET**  `/items/articles/{{id}}`
 
 ## **Parameters**
 
