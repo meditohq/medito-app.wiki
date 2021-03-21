@@ -70,13 +70,11 @@ Child attributes:
 
     The pack subtitle
 
-- `object.cover`** *string*
+- `object.cover` *string*
 
    Returns the cover image id. The cover image can be .PNG or .SVG. 
 
-   The URL for the image is:
- 
-   `/assets/{{cover}}?download`
+   The URL for the image is: `/assets/{{cover}}?download`
 
 - `object.color_primary` *string*
 
