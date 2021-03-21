@@ -23,7 +23,7 @@ Below we list all the different types and their related calls.
 
 ## type: "folder"
 
-(or `"button_type": "folder"` for the announcement)
+(or `"button_type": "folder"` for the announcement and player copy)
 
 **GET**  `/items/folders/{{id}}`
 
@@ -47,7 +47,7 @@ To reach the folder:
 
 ## type: "session"
 
-(or `"button_type": "session"` for the announcement)
+(or `"button_type": "session"` for the announcement and player cop)
 
 **GET**  `/items/sessions/{{id}}`
 
@@ -71,7 +71,7 @@ To reach the session:
 
 ## type: "daily"
 
-(or `"button_type": "daily"` for the announcement)
+(or `"button_type": "daily"` for the announcement and player cop)
 
 **GET**  `/items/dailies/{{id}}`
 
@@ -95,7 +95,7 @@ To reach the session:
 
 ## type: "article"
 
-(or `"button_type": "article"` for the announcement)
+(or `"button_type": "article"` for the announcement and player cop)
 
 **GET**  `/items/articles/{{id}}`
 
