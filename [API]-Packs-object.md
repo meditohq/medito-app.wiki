@@ -56,11 +56,17 @@ Child attributes:
 
 - `object.id` *number*
 
-    The pack ID. At the same time it's the related object's id. It can be a URL.
+    The pack ID. At the same time it's the related object's id.
+
+    For type *folder*, *session*, *daily*, *article* it returns an ID.
+
+    For type *url* it returns a web URL.
 
 - `object.type` *string*
 
-    The related object's type. Can be *folder*, *session*, *daily*, *article*, *url*.
+    The related object's type. Tells us what the pack links to. Can be folder, session, daily, article, url.
+
+    Type `url` opens a webview.
 
 - `object.title` *string*
 
