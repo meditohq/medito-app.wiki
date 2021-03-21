@@ -67,13 +67,13 @@ Unique identifier for the object.
 
 **`title`** *string*
 
-The folder’s title, meant to be displayable to users. It is displayed whenever it is shown in another folder or at on the Packs screen.
+The folder’s title, meant to be displayable to users. It is displayed whenever it is shown in another folder.
 
 ---
 
 **`subtitle`** *string*
 
-The folder’s subtitle, meant to be displayable to users. It is displayed whenever it is shown in another folder or at on the Packs screen.
+The folder’s subtitle, meant to be displayable to users. It is displayed whenever it is shown in another folder.
 Can be `null` or`empty`
 
 ---
