@@ -1,3 +1,5 @@
+[WIP]
+
 Get the details and items of a folder.
 
 ## Endpoint
@@ -100,7 +102,7 @@ Child attributes:
 
 - `items.item.type` *string*
 
-    The item type. Can be *folder*, *session*, *daily*, *article*, *url*.
+    The item type. Can be *folder*, *session*, *daily*, *article*.
 
 - `items.item.title` *string*
 
