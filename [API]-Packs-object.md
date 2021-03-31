@@ -9,7 +9,7 @@ Get a list of all packs.
 ## **Parameters**
 **ⓘ Parameters are mandatory**
 
-?sort=sort,position
+`?sort=sort,position`
 
 ## The packs object
 
