@@ -5,6 +5,7 @@ Feedback welcome :)
 ***
 
 To prevent over usage of the API you need a key to access it.
+
 To get an API key, please email hi@meditofoundation.org with the subject `API KEY REQUEST` 
 
 ✨
