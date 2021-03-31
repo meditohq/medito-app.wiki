@@ -1,5 +1,3 @@
-[WIP]
-
 Get the details and items of a folder.
 
 ## Endpoint
