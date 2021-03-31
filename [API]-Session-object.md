@@ -8,6 +8,7 @@ Get the details and files of a session.
 
 ## **Parameters**
 **ⓘ Parameters are mandatory**
+
 ?fields=*,author.html,audio.file.id,audio.file.voice,audio.file.length
 
 ## The session object
