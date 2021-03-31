@@ -131,7 +131,7 @@ Child attributes:
 
     The URL for the file is:
 
-    /assets/{{audio.file.id}}
+    /assets/{{audio.file.id}}?download
 
 - `audio.file.voice` *string*
 
