@@ -58,7 +58,7 @@ Child attributes:
 
     The background sound name.
 
-- `object.file` *array containing objects*
+- `object.file` *map containing objects*
 
    Audio file attributes.
 
