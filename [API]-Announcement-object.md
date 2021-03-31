@@ -29,7 +29,7 @@ N/A
 
 **`icon`** *string*
 
-Returns the icon id (TBA). 
+Returns the icon id (TBA - Contact us if needed). 
 
 Can be `null` or `empty`. In this case, the announcement should display accordingly.
 
