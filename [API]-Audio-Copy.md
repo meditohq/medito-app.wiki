@@ -59,7 +59,7 @@ Child attributes:
 
 - `object.button_icon` *string*
 
-   The button icon id (TBA, please reach for info)
+   Returns the icon id (TBA - Contact us if needed). 
 
 - `object.button_label` *string*
 
