@@ -57,21 +57,21 @@ Child attributes:
 
     The copy body
 
-- `object.button_icon`** *string*
+- `object.button_icon` *string*
 
    The button icon id (TBA, please reach for info)
 
-- `object.button_label`** *string*
+- `object.button_label` *string*
 
    The button label. 
 
-- `object.button_type`** *string*
+- `object.button_type` *string*
 
    Tells us what the button links to. Can be *folder*, *session*, *daily*, *article*, *url*. 
 
    Type *url* opens a webview.
 
-- `object.button_path`** *string*
+- `object.button_path` *string*
 
    Button path.
 
