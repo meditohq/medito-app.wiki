@@ -7,6 +7,7 @@ Get a list of all packs.
 **GET**  `/items/packs`
 
 ## **Parameters**
+**ⓘ Parameters are mandatory**
 
 ?sort=sort,position
 
