@@ -7,6 +7,7 @@ Get the details and files of a daily meditation session.
 **GET**  `/items/dailies/{{id}}`
 
 ## **Parameters**
+**ⓘ Parameters are mandatory**
 
 ?fields=*,author.html,audio.file.id,audio.file.voice,audio.file.length
 
