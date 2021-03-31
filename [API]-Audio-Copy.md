@@ -1,5 +1,3 @@
-[WIP]
-
 Get a list of the different copy showing at the end of a session.
 
 ## Endpoint
