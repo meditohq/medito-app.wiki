@@ -7,7 +7,7 @@ Get the details and files of a session.
 **GET**  `/items/sessions/{{id}}`
 
 ## **Parameters**
-
+**ⓘ Parameters are mandatory**
 ?fields=*,author.html,audio.file.id,audio.file.voice,audio.file.length
 
 ## The session object
