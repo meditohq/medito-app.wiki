@@ -14,36 +14,31 @@ N/A
 {
   "data": [
     {
-      "title": "Sleep",
+      "title": "Learning to sit",
+      "subtitle": "10 day course",
       "type": "folder",
-      "id": 33,
-      "cover": "39a8c242-8019-4418-ba73-0f642638bf8c",
-      "background_image": "da85aa3b-b59d-4b1e-b8a2-748120f5140d",
-      "color_primary": "#343B43"
-    },
-    {
-      "title": "Emergency",
-      "type": "folder",
-      "id": 7,
-      "cover": "e8157182-7467-49f7-8b56-0899b7fb81d8",
-      "background_image": "628b9112-9fb9-41ec-a627-18f10ef1714e",
-      "color_primary": "#C1E5D2"
-    },
-    {
-      "title": "Timer",
-      "type": "session",
-      "id": 155,
-      "cover": "118a09cb-b9c9-460d-b5eb-a116fe309fac",
-      "background_image": "08b73e5a-0e23-4d99-bb5f-20cbd0202225",
-      "color_primary": "#FCE9E9"
-    },
-    {
-      "title": "Daily Meditation",
-      "type": "daily",
-      "id": 3,
-      "cover": "1a53a6d5-7558-49d8-8c3f-ad0cc5d8f3ca",
+      "id": 13,
+      "cover": "623f9231-5043-4bde-8bf8-660bdcfcf273",
       "background_image": null,
-      "color_primary": "#FFD6C2"
+      "color_primary": "#C2FFEC"
+    },
+    {
+      "title": "Mindfulness",
+      "subtitle": "10 day course",
+      "type": "folder",
+      "id": 4,
+      "cover": "623f9231-5043-4bde-8bf8-660bdcfcf273",
+      "background_image": "b89c161a-2c64-470c-bd3e-618b4f812074",
+      "color_primary": "#C2FFEC"
+    },
+    {
+      "title": "Deepen your practice",
+      "subtitle": "10 day course",
+      "type": "folder",
+      "id": 11,
+      "cover": "623f9231-5043-4bde-8bf8-660bdcfcf273",
+      "background_image": "ff6bffa8-3b7a-44d8-a272-482fa03db574",
+      "color_primary": "#C2FFEC"
     }
   ]
 }
@@ -53,23 +48,27 @@ N/A
 
 **`data`** *array containing objects*
 
-A list of shortcuts, meant to be displayable to the user at the top of the home screen.
+A list of courses, meant to be displayable to the user on the home screen.
 
 Child attributes:
 
 - `object.title` *string*
 
-    The shortcut title
+    The course title
+
+- `object.subtitle` *string*
+
+    The course subtitle
 
 - `object.type` *string*
 
-    The related object's type. Tells us what the shortcut links to. Can be folder, session, daily, article, url.
+    The related object's type. Tells us what the course links to. Can be folder, session, daily, article, url.
 
     Type *url* opens a webview.
 
 - `object.id` *number*
 
-    The shortcut ID. At the same time it's the related object's id.
+    The course ID. At the same time it's the related object's id.
 
     For type *folder*, *session*, *daily*, *article*, it returns an ID.
 
