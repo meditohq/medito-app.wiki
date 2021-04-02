@@ -8,7 +8,7 @@ Get a list of shortcuts.
 N/A
 
 
-## The packs object
+## The shortcuts object
 
 ```json
 {
