@@ -98,6 +98,8 @@ The URL for the image is:
  
 `/assets/{{cover}}?download`
 
+Can be null or empty.
+
 ---
 
 **`color_primary`** *string*
