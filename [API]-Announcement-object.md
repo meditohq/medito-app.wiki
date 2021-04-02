@@ -63,7 +63,7 @@ Type *url* opens a webview.
 
 **`button_path`** *string*
 
-Content path.
+Destination path.
 
 For type *folder*, *session*, *daily*, *article* it returns an ID.
 
