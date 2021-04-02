@@ -8,7 +8,7 @@ Get a list of the different copy showing at the end of a session.
 
 N/A
 
-## The packs object
+## The audio copy object
 
 ```json
 {
