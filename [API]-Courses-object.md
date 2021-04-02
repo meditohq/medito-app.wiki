@@ -17,7 +17,7 @@ N/A
       "title": "Learning to sit",
       "subtitle": "10 day course",
       "type": "folder",
-      "id": 13,
+      "id": "13",
       "cover": "623f9231-5043-4bde-8bf8-660bdcfcf273",
       "background_image": null,
       "color_primary": "#C2FFEC"
@@ -26,7 +26,7 @@ N/A
       "title": "Mindfulness",
       "subtitle": "10 day course",
       "type": "folder",
-      "id": 4,
+      "id": "4",
       "cover": "623f9231-5043-4bde-8bf8-660bdcfcf273",
       "background_image": "b89c161a-2c64-470c-bd3e-618b4f812074",
       "color_primary": "#C2FFEC"
@@ -35,7 +35,7 @@ N/A
       "title": "Deepen your practice",
       "subtitle": "10 day course",
       "type": "folder",
-      "id": 11,
+      "id": "11",
       "cover": "623f9231-5043-4bde-8bf8-660bdcfcf273",
       "background_image": "ff6bffa8-3b7a-44d8-a272-482fa03db574",
       "color_primary": "#C2FFEC"
