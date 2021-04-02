@@ -66,7 +66,7 @@ Child attributes:
 
     Type *url* opens a webview.
 
-- `object.id` *number*
+- `object.id` *string*
 
     The course ID. At the same time it's the related object's id.
 
