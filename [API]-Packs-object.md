@@ -1,5 +1,3 @@
-[WIP]
-
 Get a list of all packs.
 
 ## Endpoint
