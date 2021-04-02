@@ -20,7 +20,8 @@ N/A
       "id": 26,
       "color_primary": "#C2FFCA",
       "color_secondary": "#000000",
-      "cover": "1c4ad638-0009-4d14-b298-75f724954885"
+      "cover": "1c4ad638-0009-4d14-b298-75f724954885",
+      "background_image" : null
     },
     {
       "title": "Gratitude",
@@ -29,7 +30,8 @@ N/A
       "id": 10,
       "color_primary": "#FADEA0",
       "color_secondary": "#000000",
-      "cover": "c59973b2-d956-40a2-be3e-e743b2f541bd"
+      "cover": "c59973b2-d956-40a2-be3e-e743b2f541bd",
+      "background_image" : null
     },
     {
       "title": "Mantra",
@@ -38,7 +40,8 @@ N/A
       "id": 15,
       "color_primary": "#DEF3FF",
       "color_secondary": "#000000",
-      "cover": "fdc3b09b-3ba4-4062-a72c-d91080a467f9"
+      "cover": "fdc3b09b-3ba4-4062-a72c-d91080a467f9",
+      "background_image" : null
     }
  ]
 }
@@ -81,6 +84,16 @@ Child attributes:
    The URL for the image is: `/assets/{{cover}}?download`
 
    Can be null or empty.
+
+- `object.background_image` *string*
+
+   Returns the background image id. The image image can be .PNG or .SVG. 
+
+   The URL for the image is: `/assets/{{cover}}?download`
+
+   Can be *null* or empty. 
+
+   If *null*, *color_primary* takes over.
 
 - `object.color_primary` *string*
 
