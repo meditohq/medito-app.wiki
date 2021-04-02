@@ -81,6 +81,8 @@ Child attributes:
 
    The URL for the image is: `/assets/{{cover}}?download`
 
+   Can be null or empty.
+
 - `object.background_image` *string*
 
    Returns the background image id. The image image can be .PNG or .SVG. 
