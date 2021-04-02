@@ -80,6 +80,8 @@ Child attributes:
 
    The URL for the image is: `/assets/{{cover}}?download`
 
+   Can be null or empty.
+
 - `object.color_primary` *string*
 
    Always starts with `#`. Used as the pack background color .
