@@ -103,7 +103,7 @@ Can be *null* or empty.
 
 ---
 
-**background_image** *string* {WIP}
+**`background_image`** *string* {WIP}
 
 Returns the background image id. The image image can be .PNG or .SVG. 
 
