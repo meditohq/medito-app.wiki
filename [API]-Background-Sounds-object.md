@@ -7,7 +7,7 @@ Get a list of all background sounds.
 ## **Parameters**
 **ⓘ Parameters are mandatory**
 
-`?fields=*,file.id,file.length&sort=sort,position`
+`?fields=*,file.id,file.length`
 
 ## The background sounds object
 
