@@ -17,7 +17,7 @@ N/A
       "title": "Walking Meditation",
       "subtitle": "Meditation for body & mind",
       "type": "folder",
-      "id": 26,
+      "id": "26",
       "color_primary": "#C2FFCA",
       "color_secondary": "#000000",
       "cover": "1c4ad638-0009-4d14-b298-75f724954885",
@@ -27,7 +27,7 @@ N/A
       "title": "Gratitude",
       "subtitle": "Find appreciation in daily life",
       "type": "folder",
-      "id": 10,
+      "id": "10",
       "color_primary": "#FADEA0",
       "color_secondary": "#000000",
       "cover": "c59973b2-d956-40a2-be3e-e743b2f541bd",
@@ -37,7 +37,7 @@ N/A
       "title": "Mantra",
       "subtitle": "Meditative affirmations",
       "type": "folder",
-      "id": 15,
+      "id": "15",
       "color_primary": "#DEF3FF",
       "color_secondary": "#000000",
       "cover": "fdc3b09b-3ba4-4062-a72c-d91080a467f9",
@@ -55,7 +55,7 @@ A list of packs, meant to be displayable to the user on the packs screen.
 
 Child attributes:
 
-- `object.id` *number*
+- `object.id` *string*
 
     The pack ID. At the same time it's the related object's id.
 
