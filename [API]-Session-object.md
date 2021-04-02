@@ -98,7 +98,19 @@ The URL for the image is:
  
 `/assets/{{cover}}?download`
 
-Can be null or empty.
+Can be *null* or empty.
+
+---
+
+**background_image** *string* {WIP}
+
+Returns the background image id. The image image can be .PNG or .SVG. 
+
+The URL for the image is: `/assets/{{cover}}?download`
+
+Can be *null* or empty. 
+
+If *null*, *color_primary* takes over.
 
 ---
 
