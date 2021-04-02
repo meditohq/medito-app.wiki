@@ -25,6 +25,7 @@ Session with **`id`** is `47`.
     "description": "Calm down your mind and refine your awareness by replacing your many thoughts with a single mantra. This is a great way to prepare the mind for sleep. The mantra is practiced in four stages: out loud, whispering, thinking, and pure listening.",
     "background_sound": false,
     "cover": "e1f21907-8e97-4b7b-acc1-826e38e11192",
+    "background_image": null,
     "color_primary": "#EBE7E4",
     "color_secondary": "#000000",
     "author": {
