@@ -66,7 +66,7 @@ If `CS date` == `current date` AND `CS time` < 32 hours from `current time`
 
 then do nothing
 
-#### Haven't meditated within timeframe, so streak goes back to 1
+#### Haven't meditated within timeframe, so no streak
 
 If `CS date` != `current date` AND `CS time` > 32 hours from `current time` 
 
