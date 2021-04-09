@@ -70,4 +70,4 @@ then do nothing
 
 If `CS date` != `current date` AND `CS time` > 32 hours from `current time` 
 
-then replace `CS score` by `1` and replace `CS date` by `current date`
+then replace `CS score` by `0` and replace `CS date` by `current date`
