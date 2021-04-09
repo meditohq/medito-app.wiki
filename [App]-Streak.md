@@ -10,23 +10,23 @@ We have two text files in the app logging the current streak `CS` and longest st
 ### Format
 ```
 Date: {{DD-MM-YYYY HH:MM:SS}}
-Streak: {{current streak}}
+Streak score: {{current streak}}
 ```
 ### Default value
 ```
 Date: 01-01-1970 00:00:00
-Streak: 0
+Streak score: 0
 ```
 
 
 ## Longest streak (`LS`)
 ### Format
 ```
-Streak: {{longest streak}}
+Streak score: {{longest streak}}
 ```
 ### Default value
 ```
-Streak: 0
+Streak score: 0
 ```
 
 ----
@@ -54,7 +54,7 @@ then do nothing
 
 If `CS date` != `current date` AND `CS time` > 32 hours from `current time` 
 
-then replace `CS score` by `1` and replace `CS date` by `current date`
+then replace `CS streak score` by `1` and replace `CS date` by `current date`
 
 
 
@@ -70,4 +70,20 @@ then do nothing
 
 If `CS date` != `current date` AND `CS time` > 32 hours from `current time` 
 
-then replace `CS score` by `0` and replace `CS date` by `current date`
+then replace `CS streak score` by `0` and replace `CS date` by `current date`
+
+
+## Longest streak (`LS`)
+
+### After completing a session
+
+If `CS streak score` > `LS streak score`
+
+then 
+
+replace `LS streak score` with `CS streak score` 
+
+else
+
+do nothing
+
