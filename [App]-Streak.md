@@ -9,7 +9,7 @@ We have two text files in the app logging the current streak `CS` and longest st
 
 #### Format
 ```
-Date: {{DD:MM:YYYY HH:MM:SS}}
+Date: {{DD-MM-YYYY HH:MM:SS}}
 Streak: {{current streak}}
 ```
 #### Default value
