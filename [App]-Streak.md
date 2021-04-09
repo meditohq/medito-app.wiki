@@ -1,5 +1,3 @@
-Here is the new logic for the streak we were thinking of:
-
 We have two text files in the app logging the current streak `CS` and longest streak `LS`.
 
 
