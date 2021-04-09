@@ -7,12 +7,12 @@ We have two text files in the app logging the current streak `CS` and longest st
 
 ### Format
 ```
-Date: {{DD-MM-YYYY HH:MM:SS}}
+Date: {{time in millis}}
 Streak score: {{current streak}}
 ```
 ### Default value
 ```
-Date: 01-01-1970 00:00:00
+Date: 0
 Streak score: 0
 ```
 
