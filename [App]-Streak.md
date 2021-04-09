@@ -85,3 +85,13 @@ else
 
 do nothing
 
+----
+
+# Transfer current app data
+
+## Current streak
+1. Get current streak and use it for `CS streak score` 
+2. Get current date and use it for `CS date` 
+
+## Current longest streak
+1. Get current longest streak and use it for `LS streak score` 
