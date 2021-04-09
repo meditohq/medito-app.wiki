@@ -14,7 +14,7 @@ Streak: {{current streak}}
 ```
 #### Default value
 ```
-Date: 01:01:1970 1970 00:00:00
+Date: 01-01-1970 00:00:00
 Streak: 0
 ```
 
