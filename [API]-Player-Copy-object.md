@@ -2,13 +2,13 @@ Get a list of the different copy showing at the end of a session.
 
 ## Endpoint
 
-**GET**  `/items/audio_copy`
+**GET**  `/items/player_copy`
 
 ## **Parameters**
 
 N/A
 
-## The audio copy object
+## The player copy object
 
 ```json
 {
