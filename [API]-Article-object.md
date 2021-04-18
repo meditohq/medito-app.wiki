@@ -18,7 +18,7 @@ For article with **`id`** is `1`.
     "id": 1,
     "title": "Updates",
     "subtitle": "Read about our latest news",
-    "body": "<p>We have updated the app! <b>We hope you like it</b></p>"
+    "body": "Loving Kindness (or 'Metta') meditation, involves directing warmth and positivity to ourselves and to others. This type of meditation cultivates a more compassionate and empathetic mindset, which has been shown to increase happiness, reduce stress and improve overall wellbeing, as well as enhancing our relationships with those around us.\n\n**Read more in the Medito blog**:\n- [A simple guide to Loving Kindness meditation](https://meditofoundation.org/blog/simple-guide-loving-kindness-meditation-mindfulness)"
   }
 }
 ```
