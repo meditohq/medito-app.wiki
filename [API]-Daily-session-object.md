@@ -13,8 +13,8 @@ Get the details and files of a daily meditation session.
 
 ## The daily session object
 
-ⓘ See [Session object](https://github.com/meditohq/medito-app/wiki/%5BAPI%5D-Session-object)
+See [Session object](https://github.com/meditohq/medito-app/wiki/%5BAPI%5D-Session-object)
 
 ## Attributes
 
-ⓘ See [Session object](https://github.com/meditohq/medito-app/wiki/%5BAPI%5D-Session-object)
+See [Session object](https://github.com/meditohq/medito-app/wiki/%5BAPI%5D-Session-object)
