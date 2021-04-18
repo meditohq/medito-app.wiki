@@ -29,4 +29,4 @@ The title of the message.
 
 **`body`** *string*
 
-The body of the message. Contains HTML.
+The body of the message. Contains markdown.
