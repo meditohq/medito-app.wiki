@@ -53,7 +53,7 @@ Child attributes:
 
 - `object.body` *string*
 
-    The copy body
+    The copy body. It contains markdown.
 
 - `object.button_icon` *string*
 
