@@ -9,7 +9,7 @@ Get the details and files of a daily meditation session.
 ## **Parameters**
 **ⓘ Parameters are mandatory**
 
-`?fields=*,author.html,audio.file.id,audio.file.voice,audio.file.length`
+`?fields=*,author.body,audio.file.id,audio.file.voice,audio.file.length`
 
 ## The session object
 
