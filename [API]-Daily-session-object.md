@@ -77,7 +77,7 @@ Can be `null` or`empty`
 
 **`description`** *string*
 
-The session's description, meant to be displayable to users on the session's settings screen. It contains any sort of HTML tags.
+The session's description, meant to be displayable to users on the session's settings screen. It contains markdown.
 
 ---
 
@@ -110,9 +110,9 @@ Always starts with `#`. Used as a secondary color on the session's settings and 
 
 ---
 
-**`author.html`** *associative array*
+**`author.body`** *associative array*
 
-A key-value pair that you use on the session' settings and player screen. It contains HTML tags.
+A key-value pair that you use on the session' settings and player screen. It contains markdown.
 Can be `null` or `empty`
 
 ---
