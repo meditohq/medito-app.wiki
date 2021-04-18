@@ -18,7 +18,7 @@ For article with **`id`** is `1`.
     "id": 1,
     "title": "Updates",
     "subtitle": "Read about our latest news",
-    "html": "<p>We have updated the app! <b>We hope you like it</b></p>"
+    "body": "<p>We have updated the app! <b>We hope you like it</b></p>"
   }
 }
 ```
@@ -44,6 +44,6 @@ Can be `null` or `empty`
 
 ---
 
-**`html`** *string*
+**`body`** *string*
 
-The article's body, meant to be displayable to the user. It contains HTML tags.
+The article's body, meant to be displayable to the user. Contains markdown.
