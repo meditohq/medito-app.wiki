@@ -72,10 +72,10 @@ The folder’s title, meant to be displayable to users. It is displayed whenever
 
 ---
 
-**`subtitle`** *string*
+**`description`** *string*
 
-The folder’s subtitle, meant to be displayable to users. It is displayed whenever it is shown in another folder.
-Can be `null` or`empty`
+The folder's description, meant to be displayable to users in the folder's header. It contains markdown. 
+Can be `null` or `empty`
 
 ---
 
@@ -86,6 +86,24 @@ Returns the cover image id. The cover image can be .PNG or .SVG.
 The URL for the image is:
  
 `/assets/{{cover}}?download`
+
+---
+
+**`background_image`** *string* {WIP}
+
+Returns the background image id to display as a background for the cover image. The image image can be .PNG or .SVG. 
+
+The URL for the image is: `/assets/{{cover}}?download`
+
+Can be *null* or empty. 
+
+If *null*, *color_primary* takes over.
+
+---
+
+**`color_primary`** *string*
+
+Always starts with `#`. Used as a gradient color in the folder's header & as a cover box background color.
 
 ---
 
