@@ -80,7 +80,7 @@ Can be `null` or `empty`
 
 **`description`** *string*
 
-The session's description, meant to be displayable to users on the session's settings screen. It contains any sort of HTML tags.
+The session's description, meant to be displayable to users on the session's settings screen. It contains markdown.
 
 ---
 
