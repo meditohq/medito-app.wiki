@@ -29,7 +29,7 @@ Session with **`id`** is `47`.
     "color_primary": "#EBE7E4",
     "color_secondary": "#000000",
     "author": {
-      "html": "By <a href=\"https://liveanddare.com/\">Giovanni Dienstmann</a>"
+       "body": "By [Giovanni Dienstmann](https://liveanddare.com/)"
     },
     "audio": [
       {
