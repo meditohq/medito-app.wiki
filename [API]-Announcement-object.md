@@ -43,7 +43,7 @@ Always starts with `#`. Used for the icon and button background color.
 
 **`body`** *string*
 
-The announcement's body. Contains HTML.
+The announcement's body. Contains markdown.
 
 ---
 
