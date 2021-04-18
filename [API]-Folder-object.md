@@ -17,9 +17,12 @@ Folder with **`id`** is `22`.
 {
   "data": {
     "id": 22,
-    "title": "Sounds",
-    "subtitle": "For meditative ambience",
-    "cover": "71c4f70f-138d-43f6-8af1-245b4c95d679",
+    "title": "Stress & Anxiety",
+    "subtitle": "Overcome negative emotions",
+    "cover": "89264fb0-cbe3-471a-b1e7-7143739fc699",
+    "background_image": null,
+    "color_primary": "#FEF5C7",
+    "description": "Mindfulness meditation can help us deal with stress & anxiety by transforming the way we actually experience them, diminishing their power over us.",
     "items": [
       {
         "item": {
